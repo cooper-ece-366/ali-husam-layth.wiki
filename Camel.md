@@ -1,6 +1,6 @@
 [Back to home...](https://github.com/cooper-ece-366/ali-husam-layth/wiki)
 
-[[/Images/Camel Diagram.png|Camel Initial Diagram]]
+[[/Images/camel_diagram.png|Camel Initial Diagram]]
 
 # Business Outcomes: 
 Help Muslims find Halal food locations and Mosques nearby all in one place! 
