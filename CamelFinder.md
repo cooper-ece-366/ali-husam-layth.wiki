@@ -1,7 +1,7 @@
 #Business Outcomes: 
 Help Muslims find Halal food locations and Mosques nearby all in one place! 
 
-##User Requirements
+## User Requirements
 (UR-1) Website to allow the searching of halal food locations. 
 (UR-2) Website to allow the searching of Mosque locations. 
 (UR-3) Give a unique and interesting user interface experience. 
@@ -12,16 +12,16 @@ Help Muslims find Halal food locations and Mosques nearby all in one place!
 (UR-8) Personalized page for users favorited locations. 
 (UR-9) Give Qiblah direction as well as prayer timings given the users location. 
 
-##System Requirements
+## System Requirements
 (SR-1) User will access the application via a browser and possibly a mobile app.
 (SR-2) The application will scrape the web for the necessary data.
 (SR-3) Database stores user information / utilize browser storage/cookies. 
 
-##User Profiles
+## User Profiles
 System administrator
 User
 
-##Functional Requirements
+## Functional Requirements
 (FR-1) Requirement: From UR-1 and UR-2, the user will utilize the searching functionality based off location to find desired resources. 
 (FR-2) Requirement: From UR-3, the user will be presented with a unique and Islamic design that will deepen their faith in Islam. 
 (FR-3) Requirement: From UR-4 and UR-5, leverage existing functionality to present user with plausible and relevant food locations on a map. 
@@ -29,13 +29,13 @@ User
 (FR-5) Requirement: From UR-7, based off user favorited locations curate a page for the user to have an all in one shabang.
 (FR-6) Requirement: From UR-1, the user will be presented with an operable webpage, to say the least. 
 
-##Use Case
+## Use Case
 (UC-1): From FR-6, the user will go to the address https://camelfinder.com, choose sign-up to create their account and register, or choose log-in.
 (UC-2): From FR-1, the user will input their location or have it auto-detected to begin their searching craze. 
 (UC-3): From FR-5, the user will favorite locations that tickles their pickle. 
 (UC-4): From FR-4, the user will navigate to a page to view prayer timings and the Qiblah location. 
 
-##User Stories
+## User Stories
 (US-1): From UC-1, purchase the domain name
 (US-2): From UC-1, configure domain name into the cloud provider of choice
 (US-3): From UC-2, find resources to efficiently and sufficiently grab data from.
