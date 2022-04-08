@@ -48,12 +48,10 @@ Help Muslims find Halal food locations and Mosques nearby all in one place!
 * (US-4): From UC-3, provide a mechanism that allows users to save past restaurants, mosques and relevant information.  
 * (US-5): From UC-4, create a UI to view prayer timings and a sophisticated and detailed compass to see Qiblah location.  
 
-[HUSAM-US-2](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-2)
+## Branches and Progress
 
-[ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)
-
-[LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
-
-[HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)
-
-[ALI-US-10](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-10)
+* [HUSAM-US-2](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-2)
+* [ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)
+* [LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
+* [HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)
+* [ALI-US-10](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-10)
