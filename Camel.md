@@ -53,5 +53,6 @@ Help Muslims find Halal food locations and Mosques nearby all in one place!
 * [HUSAM-US-2](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-2)
 * [ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)
 * [LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
+* [HUSAM-US-7](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-7)
 * [HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)
 * [ALI-US-10](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-10)
