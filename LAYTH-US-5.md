@@ -2,4 +2,6 @@
 
 5 points:
 
-The user needs to see the prayer times for the 5 daily prayers. I will webscrape websites to obtain this information and display it to the user on the "Salah times" webpage.
+The user will need to see the prayer times for the 5 daily prayers. I will first experiment with a webscraping script that will gather the information needed for this page and send it to the client side React app for display. 
+
+Furthermore, I will consider and implement an alternative method to retrieve the same data and more! Ultimately, the IslamicFinder API was used to gather qiblah information and salah times based on location
