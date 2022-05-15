@@ -2,6 +2,6 @@
 
 5 Points:
 
-As a user on the Camel App, I want to see information regarding mosques near me using my location or the option to input a location I intend to visit. 
+A user on Camel will also want to view Masjid information. Similar to the restaurants results (US-2), I will consider resources for gathering data on the server side. Either through web scraping or an API (Google Places API was used in the end) 
 
-I'll set up a simple web scraper to find a base list of mosques at a specified location (either current location or one provided) and set up an API Endpoint to view said list on the simple react web app
+I will set up the server side controller and functions to retrieve the discussed resources. I'll additionally consider discussing with the group ways to condense and clean up the server code, as the restaurants and mosque controllers and classes will do very similar things...
