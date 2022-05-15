@@ -59,8 +59,20 @@ Help Muslims find Halal food locations and Mosques nearby all in one place!
 * (UC-4): From FR-4, the user will navigate to a page to view prayer timings and the Qiblah location. 
 
 ## User Stories
-* (US-1): From UC-1, purchase the domain name
-* (US-2): From UC-1, configure domain name into the cloud provider of choice
-* (US-3): From UC-2, find resources to efficiently and sufficiently grab data from.
-* (US-4): From UC-3, provide a mechanism that allows users to save past restaurants, mosques and relevant information.  
-* (US-5): From UC-4, create a UI to view prayer timings and a sophisticated and detailed compass to see Qiblah location.  
+* (US-1): From UC-1, purchase the domain name and configure domain name into cloud provider of choice.
+* (US-2): From UC-2, set up application react front end and java server backend. Consider different techniques to retrieve relevant information on nearby places and stores
+* (US-3): From UC-3, provide a mechanism that allows logged in users to save past restaurants, mosques and relevant information.  
+* (US-4): Leverage past resources to gather nearby mosques. Display results on the react front end
+* (US-5): Create a webscraper to gather islamic qiblah direction and prayer times data. Alternatively, search for a relevant API to do the same 
+* (US-6): Set up JPA and Spring Boot backend to store favorited items by the user. Display the marked items on a user basis in the Profile page
+* (US-7): Generalize location attributes to allow the user to see results based on their location. Further provide a means for the user to search for results based on any given location
+* (US-8): Add user functionality to retrieve the maximum number of results. Combine java backend classes to reduce "cut and paste" coding - add additional member functions for next page logic
+* (US-9): Offer users a social login system - secure the front end to only allow users to access items and results if they're a verified user! Upgrade the front end to class components in order to integrate with the social login system 
+* (US-10): Provide users with a usable front end UI. Change the home page, coloring scheme, and create components to display the results on each page compactly 
+* (US-11): Provide users with a map indicating the Qiblah directions on the prayer info page
+* (US-12): Display a map on each page for users to visualize their distance to some of the restaurant and mosque options! 
+* (US-13): Generalize location attribute in the athan and Islamic Finder API
+* (US-14): Secure API Endpoints on the server and backend - verify that a bearer token is required! 
+* (US-15): Create an algorithm to provide users with data based on past users and their location
+* (US-16): Filter and reorder result items for users on the front end 
+* (US-17): Create a resources page for other muslims to share their thoughts, relevant links and videos, and other islamic resources!
