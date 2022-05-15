@@ -1,7 +1,5 @@
 [Back to requirements...](https://github.com/cooper-ece-366/ali-husam-layth/wiki/Camel)
 
-# HUSAM-US-3: 
-
 6 Points: 
 
 Once a user has a list of resources at their disposal, we would like to offer them the ability to save any mosque or restaurant for later! I will set up the framework on the React client side for the user to click buttons and save, delete, and view results they've marked. 
