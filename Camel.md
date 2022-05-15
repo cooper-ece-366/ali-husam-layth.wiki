@@ -15,6 +15,9 @@
 [LAYTH-US-12](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-12)  
 [LAYTH-US-13](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-13)  
 [ALI-US-14](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-14)  
+[ALI-US-15](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-15)  
+[LAYTH-US-16](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-16)  
+[HUSAM-US-17](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-17)  
 
 # Sprint Reviews
 
