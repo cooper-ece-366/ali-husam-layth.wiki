@@ -6,7 +6,7 @@
 [HUSAM-US-3](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-3)  
 [ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)  
 [LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)  
-[LAYTH-US-6](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)  
+[LAYTH-US-6](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-6)  
 [HUSAM-US-7](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-7)  
 [ALI-US-8](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-8)  
 [HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)  
