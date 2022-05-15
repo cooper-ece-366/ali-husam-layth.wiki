@@ -1,5 +1,14 @@
 [Back to home...](https://github.com/cooper-ece-366/ali-husam-layth/wiki)
 
+# Branches and Sprint Progress
+
+* [HUSAM-US-2](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-2)
+* [ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)
+* [LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
+* [HUSAM-US-7](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-7)
+* [HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)
+* [ALI-US-10](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-10)
+
 <img width="828" alt="camel_diagram" src="https://user-images.githubusercontent.com/69914918/156073449-00e01029-9a0a-4029-b9ce-0f028aa0ee2e.png">
 
 Camel Initial Diagram
@@ -47,12 +56,3 @@ Help Muslims find Halal food locations and Mosques nearby all in one place!
 * (US-3): From UC-2, find resources to efficiently and sufficiently grab data from.
 * (US-4): From UC-3, provide a mechanism that allows users to save past restaurants, mosques and relevant information.  
 * (US-5): From UC-4, create a UI to view prayer timings and a sophisticated and detailed compass to see Qiblah location.  
-
-## Branches and Progress
-
-* [HUSAM-US-2](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-2)
-* [ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)
-* [LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
-* [HUSAM-US-7](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-7)
-* [HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)
-* [ALI-US-10](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-10)
