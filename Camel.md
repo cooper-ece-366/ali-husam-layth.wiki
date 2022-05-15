@@ -21,7 +21,7 @@
 
 # Sprint Reviews
 
-A detailed recap of each sprint period and comments received is provided [here](https://github.com/cooper-ece-366/ali-husam-layth/wiki/sprint-recap)
+A detailed recap of each sprint period and comments received is provided [here](https://github.com/cooper-ece-366/ali-husam-layth/wiki/sprint-recap). Assignments for each branch and comments after the review will be provided additionally 
 
 # UML and Diagrams
 
