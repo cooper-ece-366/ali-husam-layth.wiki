@@ -16,9 +16,11 @@
 [HUSAM-US-13](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-13)  
 [ALI-US-14](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-14)  
 
-## Sprint Reviews
+# Sprint Reviews
 
 A detailed recap of each sprint period and comments received is provided [here](https://github.com/cooper-ece-366/ali-husam-layth/wiki/sprint-recap)
+
+# UML and Diagrams
 
 <img width="828" alt="camel_diagram" src="https://user-images.githubusercontent.com/69914918/156073449-00e01029-9a0a-4029-b9ce-0f028aa0ee2e.png">
 
