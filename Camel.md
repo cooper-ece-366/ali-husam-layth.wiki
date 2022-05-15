@@ -6,14 +6,14 @@
 [HUSAM-US-3](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-3)  
 [ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)  
 [LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)  
-[LAYTH-US-6](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-6)  
+[HUSAM-US-6](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-6)  
 [HUSAM-US-7](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-7)  
 [ALI-US-8](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-8)  
 [HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)  
 [ALI-US-10](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-10)  
 [LAYTH-US-11](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-11)  
 [HUSAM-US-12](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-12)  
-[HUSAM-US-13](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-13)  
+[LAYTH-US-13](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-13)  
 [ALI-US-14](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-14)  
 
 # Sprint Reviews
