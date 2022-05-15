@@ -3,7 +3,7 @@
 # Branches and Sprint Progress
 
 [HUSAM-US-2](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-2)  
-[ALI-US-3](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-3)  
+[HUSAM-US-3](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-3)  
 [ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)  
 [LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)  
 [LAYTH-US-6](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)  
