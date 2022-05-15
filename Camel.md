@@ -2,20 +2,20 @@
 
 # Branches and Sprint Progress
 
-* [HUSAM-US-1](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-1)
-* [HUSAM-US-2](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-2)
-* [ALI-US-3](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-3)
-* [ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)
-* [LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
-* [LAYTH-US-6](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
-* [HUSAM-US-7](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-7)
-* [ALI-US-8](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-8)
-* [HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)
-* [ALI-US-10](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-10)
-* [LAYTH-US-11](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-11)
-* [HUSAM-US-11](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-12)
-* [HUSAM-US-13](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-13)
-* [ALI-US-14](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-14)
+[HUSAM-US-1](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-1)
+[HUSAM-US-2](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-2)
+[ALI-US-3](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-3)
+[ALI-US-4](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-4)
+[LAYTH-US-5](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
+[LAYTH-US-6](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-5)
+[HUSAM-US-7](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-7)
+[ALI-US-8](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-8)
+[HUSAM-US-9](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-9)
+[ALI-US-10](https://github.com/cooper-ece-366/ali-husam-layth/wiki/ALI-US-10)
+[LAYTH-US-11](https://github.com/cooper-ece-366/ali-husam-layth/wiki/LAYTH-US-11)
+[HUSAM-US-11](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-12)
+[HUSAM-US-13](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-13)
+[ALI-US-14](https://github.com/cooper-ece-366/ali-husam-layth/wiki/HUSAM-US-14)
 
 <img width="828" alt="camel_diagram" src="https://user-images.githubusercontent.com/69914918/156073449-00e01029-9a0a-4029-b9ce-0f028aa0ee2e.png">
 
