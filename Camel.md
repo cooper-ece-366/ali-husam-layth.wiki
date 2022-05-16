@@ -27,6 +27,18 @@ A detailed recap of each sprint period and comments received is provided [here](
 
 <img width="828" alt="camel_diagram" src="https://user-images.githubusercontent.com/69914918/156073449-00e01029-9a0a-4029-b9ce-0f028aa0ee2e.png">
 
+# UML Architecture
+
+![arhcitecture](https://user-images.githubusercontent.com/54966136/168513235-85ba530a-6ddc-4549-abe9-4feeae59cb2e.jpg)
+
+# Sequence Diagram
+
+![sequenceDiagram](https://user-images.githubusercontent.com/54966136/168513241-effaf9ca-5d3e-4324-8f47-88d003b6f6bc.jpg)
+
+# Class Hierarchy Diagram
+
+![classHierarchy](https://user-images.githubusercontent.com/54966136/168513246-ee8b751d-059e-4183-84c5-394a5b8cf789.jpg)
+
 Camel Initial Diagram
 
 # Business Outcomes: 
