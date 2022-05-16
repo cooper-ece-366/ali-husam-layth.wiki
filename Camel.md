@@ -23,10 +23,6 @@
 
 A detailed recap of each sprint period and comments received is provided [here](https://github.com/cooper-ece-366/ali-husam-layth/wiki/sprint-recap). Assignments for each branch and comments after the review will be provided additionally 
 
-# UML and Diagrams
-
-<img width="828" alt="camel_diagram" src="https://user-images.githubusercontent.com/69914918/156073449-00e01029-9a0a-4029-b9ce-0f028aa0ee2e.png">
-
 # UML Architecture
 
 ![arhcitecture](https://user-images.githubusercontent.com/54966136/168513235-85ba530a-6ddc-4549-abe9-4feeae59cb2e.jpg)
